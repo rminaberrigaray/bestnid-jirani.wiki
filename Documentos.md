@@ -7,3 +7,4 @@ En esta página se recopilarán todos los documentos relacionados al proyecto.
 [SRS](https://github.com/rminaberrigaray/bestnid-jirani/blob/master/Std-830-2015.doc?raw=true)
 
 [Ley 25.326 - Protección de datos personales](http://www1.hcdn.gov.ar/dependencias/dip/textos%20actualizados/25326.010408.pdf)
+
