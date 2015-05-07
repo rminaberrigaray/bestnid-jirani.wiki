@@ -26,3 +26,6 @@ En esta página se recopilarán todos los documentos relacionados al proyecto.
 
 [PGP](https://github.com/rminaberrigaray/bestnid-jirani/blob/master/Entrega%203/PGP-2015%20(2)%20original.docx)
 
+**Reentrega2**
+
+[Diagrama entidad-relaciona](https://github.com/rminaberrigaray/bestnid-jirani/blob/master/Reentrega2/der1.jpg)
