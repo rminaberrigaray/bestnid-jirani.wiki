@@ -22,6 +22,7 @@ En esta página se recopilarán todos los documentos relacionados al proyecto.
 
 [Diagrama entidad-relación](https://github.com/rminaberrigaray/bestnid-jirani/raw/master/Entrega%202/der.jpg)
 
+**Tercera entrega**
 
-[Entrega 3](https://github.com/rminaberrigaray/bestnid-jirani/blob/master/Entrega%203/PGP-2015%20(2)%20original.docx)
+[PGP](https://github.com/rminaberrigaray/bestnid-jirani/blob/master/Entrega%203/PGP-2015%20(2)%20original.docx)
 
