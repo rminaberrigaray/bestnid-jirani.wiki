@@ -28,4 +28,4 @@ En esta página se recopilarán todos los documentos relacionados al proyecto.
 
 **Reentrega2**
 
-[Diagrama entidad-relaciona](https://github.com/rminaberrigaray/bestnid-jirani/blob/master/Reentrega2/der1.jpg)
+[Diagrama entidad-relacional](https://github.com/rminaberrigaray/bestnid-jirani/blob/master/Reentrega2/der1.jpg)
