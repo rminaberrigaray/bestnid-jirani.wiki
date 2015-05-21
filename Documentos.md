@@ -34,3 +34,7 @@ En esta página se recopilarán todos los documentos relacionados al proyecto.
 
 [PGP](https://github.com/rminaberrigaray/bestnid-jirani/tree/master/Reentrega3)
 
+**Cuarta entrega**
+
+[Diseño de interfaces](https://github.com/rminaberrigaray/bestnid-jirani/blob/master/Entrega%204/Dise%C3%B1o-de-Interfaces-2015.doc)
+
