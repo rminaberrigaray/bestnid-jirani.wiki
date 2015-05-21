@@ -32,5 +32,5 @@ En esta página se recopilarán todos los documentos relacionados al proyecto.
 
 **Reentrega 3**
 
-[Reentrega 3](https://github.com/rminaberrigaray/bestnid-jirani/tree/master/Reentrega3)
+[PGP](https://github.com/rminaberrigaray/bestnid-jirani/tree/master/Reentrega3)
 
