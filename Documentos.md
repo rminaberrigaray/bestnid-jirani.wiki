@@ -38,3 +38,5 @@ En esta página se recopilarán todos los documentos relacionados al proyecto.
 
 [Diseño de interfaces](https://github.com/rminaberrigaray/bestnid-jirani/blob/master/Entrega%204/Dise%C3%B1o-de-Interfaces-2015.doc)
 
+[Riesgos](https://github.com/rminaberrigaray/bestnid-jirani/blob/master/Entrega%204/Riesgos-2015.doc)
+
