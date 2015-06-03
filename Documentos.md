@@ -40,3 +40,6 @@ En esta página se recopilarán todos los documentos relacionados al proyecto.
 
 [Riesgos](https://github.com/rminaberrigaray/bestnid-jirani/raw/master/Entrega%204/Riesgos-2015.doc)
 
+**Reentrega 4**
+
+[Diseño de interfaces](https://github.com/rminaberrigaray/bestnid-jirani/raw/master/Reentrega4/Dise%C3%B1o-de-Interfaces-2015.doc)
